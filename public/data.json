@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Fix login authentication bug",
+    "description": "Users are unable to log in using Google OAuth. Need to check API response and token validation.",
+    "status": "In Progress",
+    "priority": "High"
+  },
+  {
+    "id": 2,
+    "title": "Update landing page hero section",
+    "description": "Replace the hero image and update the tagline text for the upcoming product launch.",
+    "status": "Pending",
+    "priority": "Medium"
+  },
+  {
+    "id": 3,
+    "title": "Database backup",
+    "description": "Schedule automatic daily backups to AWS S3 and verify restore functionality.",
+    "status": "Completed",
+    "priority": "Low"
+  },
+  {
+    "id": 4,
+    "title": "Implement dark mode toggle",
+    "description": "Add a switch in the settings to allow users to toggle between light and dark themes.",
+    "status": "In Review",
+    "priority": "Medium"
+  },
+  {
+    "id": 5,
+    "title": "Optimize image loading",
+    "description": "Use lazy loading and compression to improve page performance and reduce initial load time.",
+    "status": "In Progress",
+    "priority": "High"
+  },
+  {
+    "id": 6,
+    "title": "Write unit tests for user module",
+    "description": "Add Jest tests for user registration, login, and profile update APIs.",
+    "status": "Pending",
+    "priority": "Critical"
+  }
+]
